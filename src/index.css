@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  background-color: rgb(27, 37, 59);
+  /* slate-900 */
+  color: white;
+}
